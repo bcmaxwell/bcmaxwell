@@ -12,12 +12,11 @@ I bring 15+ years of technical and enterprise software experience into backend a
 - Building AI tools and automation utilities (portfolio projects in progress)
 
 ### 🛠️ Tech & Tools
-**Languages:** Python · SQL · JavaScript / TypeScript · Node.js
-**AI / ML:** LangChain · RAG · Prompt Engineering · AWS AI tools
-**Cloud & Infra:** GCP · Cloud Run · AWS (Lambda, DynamoDB, API Gateway) · CI/CD
-**Backend & Data:** Express · REST APIs · Data Analysis · Automation
+**Languages:** Python · SQL · JavaScript / TypeScript · Node.js<br>
+**AI / ML:** LangChain · RAG · Prompt Engineering · AWS AI tools<br>
+**Cloud & Infra:** GCP · Cloud Run · AWS (Lambda, DynamoDB, API Gateway) · CI/CD<br>
+**Backend & Data:** Express · REST APIs · Data Analysis · Automation<br>
 **Practices:** Git · Unix/Linux · Agile · Technical Documentation
-
 ### 📜 Certifications
 - **AWS Certified AI Practitioner** (AIF-C01)
 
